@@ -1,0 +1,18 @@
+
+{
+  "domain": "athom_rgbcw_ble",
+  "name": "Athom BLE Bulb",
+  "version": "1.0.0",
+  "documentation": "https://github.com/athom-tech/esp32-configs",
+  "config_flow": true,
+  "dependencies": [
+    "bluetooth_adapters"
+  ],
+  "bluetooth": [
+    {
+      "service_uuid": "7c6e0001-8a7b-4d3c-9e2f-123456789001",
+      "connectable": true
+    }
+  ],
+  "iot_class": "local_push"
+}

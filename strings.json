@@ -1,0 +1,14 @@
+
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Athom BLE Bulb",
+        "description": "Enter the Bluetooth MAC address of your Athom bulb.",
+        "data": {
+          "address": "Bluetooth MAC address"
+        }
+      }
+    }
+  }
+}
